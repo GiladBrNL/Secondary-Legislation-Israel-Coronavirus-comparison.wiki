@@ -2,7 +2,7 @@ Welcome to the Secondary-Legislation-Israel-Coronavirus-comparison wiki!
 SecLeg <- read_excel("~/Data regulations Israel/SecLeg.xlsx")
 View(SecLeg)
 #average 24 months prior to the start of the pandemic regulations in Israel 
-average_prior<- 8758
+average_prior<- 8036
 data.frame(SecLeg)
 # plot bytes by month -----------------------------------------------------
 par(mfrow= c(1,3))
